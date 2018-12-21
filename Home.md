@@ -5,7 +5,7 @@ Vinesi is an administrative web application. Its purpose is to assist the end us
 
 ### Use Cases
 
-
+![](https://github.com/nedzof/vinesi/blob/master/images/Vinesi%20Use%20Case.jpg)
 
 * UC01-[Login to Vinesi] The user can login to the application by entering an e-mail and password. The user should be able 
   to logout once transactions are finished.
@@ -18,8 +18,11 @@ Vinesi is an administrative web application. Its purpose is to assist the end us
 * UC08-[Convert list to PDF] The user can convert a lease, invoice or expense list to a PDF file.
 
 ## Design
-<image, Layering Structure>
-<image, Layering Model>
+![](https://github.com/nedzof/vinesi/blob/master/images/Layering%20Model.jpg)
+
+
+![](https://github.com/nedzof/vinesi/blob/master/images/Layering%20Structure.jpg)
+
 
 ## Implementation
 
